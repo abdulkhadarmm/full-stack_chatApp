@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: chatapp-frontend
-          image: abdulkhadarmm12/chatapp-frontend:latest
+          image: abdulkhadarmm12/chatapp-frontend:v2
           ports:
             - containerPort: 80
           readinessProbe:
