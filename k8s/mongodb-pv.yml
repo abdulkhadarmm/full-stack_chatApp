@@ -3,6 +3,7 @@ kind: PersistentVolume
 metadata:
   name: mongodb-pv
 spec:
+  storageClassName: manual
   accessModes:
     - ReadWriteOnce
   capacity:
