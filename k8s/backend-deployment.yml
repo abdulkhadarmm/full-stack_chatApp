@@ -26,7 +26,7 @@ spec:
             - name: COOKIE_SECURE
               value: "false"
             - name: CORS_ORIGIN
-              value: "http://localhost,http://3.7.70.2"
+              value: "http://localhost,http://15.207.113.136"
             - name: MONGODB_URI
               valueFrom:
                 secretKeyRef:
